@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-17)
+## Unreleased (2026-11-28)
 
 <section class="features">
 
@@ -231,9 +231,9 @@
 
 ### Closed Issues
 
-A total of 8 issues were closed in this release:
+A total of 10 issues were closed in this release:
 
-[#10378](https://github.com/stdlib-js/stdlib/issues/10378), [#11152](https://github.com/stdlib-js/stdlib/issues/11152), [#11334](https://github.com/stdlib-js/stdlib/issues/11334), [#11347](https://github.com/stdlib-js/stdlib/issues/11347), [#12209](https://github.com/stdlib-js/stdlib/issues/12209), [#13237](https://github.com/stdlib-js/stdlib/issues/13237), [#13963](https://github.com/stdlib-js/stdlib/issues/13963), [#16308](https://github.com/stdlib-js/stdlib/issues/16308)
+[#10378](https://github.com/stdlib-js/stdlib/issues/10378), [#11152](https://github.com/stdlib-js/stdlib/issues/11152), [#11334](https://github.com/stdlib-js/stdlib/issues/11334), [#11347](https://github.com/stdlib-js/stdlib/issues/11347), [#12209](https://github.com/stdlib-js/stdlib/issues/12209), [#13237](https://github.com/stdlib-js/stdlib/issues/13237), [#13963](https://github.com/stdlib-js/stdlib/issues/13963), [#16308](https://github.com/stdlib-js/stdlib/issues/16308), [#16454](https://github.com/stdlib-js/stdlib/issues/16454), [#16796](https://github.com/stdlib-js/stdlib/issues/16796)
 
 </section>
 
@@ -245,6 +245,17 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`3ecdfe3`](https://github.com/stdlib-js/stdlib/commit/3ecdfe39090275f99e4c4f66b3867cb104065312) - **docs:** update examples [(#16916)](https://github.com/stdlib-js/stdlib/pull/16916) _(by stdlib-bot)_
+-   [`f8092f9`](https://github.com/stdlib-js/stdlib/commit/f8092f9549829fc21dc67604e36448e581b95643) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/atleast1d` [(#16908)](https://github.com/stdlib-js/stdlib/pull/16908) _(by Aryan Sachin, Athan Reines)_
+-   [`78e0d9b`](https://github.com/stdlib-js/stdlib/commit/78e0d9bb304030d2ef3c4437b42b859b1372a233) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/atleast2d` [(#16909)](https://github.com/stdlib-js/stdlib/pull/16909) _(by Aryan Sachin, Athan Reines)_
+-   [`554abf2`](https://github.com/stdlib-js/stdlib/commit/554abf2839e5f142a8c14dbd61725a4c08951684) - **docs:** improve doctests for ndarray instances in `ndarray/base/from-scalar` [(#16906)](https://github.com/stdlib-js/stdlib/pull/16906) _(by Tanu Saini, Athan Reines)_
+-   [`166a24a`](https://github.com/stdlib-js/stdlib/commit/166a24a18c739cd5e0f1eb23271158fd26e33170) - **chore:** fix C lint errors [(#16797)](https://github.com/stdlib-js/stdlib/pull/16797) _(by Kartik, Athan Reines)_
+-   [`b4c71e0`](https://github.com/stdlib-js/stdlib/commit/b4c71e050447cb4726c457388d250a862d1c99a2) - **chore:** clean-up [(#16778)](https://github.com/stdlib-js/stdlib/pull/16778) _(by Philipp Burckhardt)_
+-   [`496150c`](https://github.com/stdlib-js/stdlib/commit/496150cde586c4919fb2c10c52bf0dc5dbcea394) - **docs:** fix example in `ndarray/base/buffer` [(#16831)](https://github.com/stdlib-js/stdlib/pull/16831) _(by Philipp Burckhardt)_
+-   [`b67b566`](https://github.com/stdlib-js/stdlib/commit/b67b5668ac082fccf229d76d02f61b3da2696b30) - **chore:** fix C lint errors [(#16464)](https://github.com/stdlib-js/stdlib/pull/16464) _(by raus7n, Athan Reines)_
+-   [`5f2fd5a`](https://github.com/stdlib-js/stdlib/commit/5f2fd5ad621095b8b7dd65434f6090d9b042a3cb) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`04df932`](https://github.com/stdlib-js/stdlib/commit/04df93287fb44ab4c5c0d9adf6a840067aa3da47) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`3361449`](https://github.com/stdlib-js/stdlib/commit/33614496a0eb06b7e87b906296815f606b3e3df7) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`7d91d9e`](https://github.com/stdlib-js/stdlib/commit/7d91d9e30b91232fc38e80efa2058405069296bc) - **docs:** update example [(#16670)](https://github.com/stdlib-js/stdlib/pull/16670) _(by stdlib-bot)_
 -   [`da42829`](https://github.com/stdlib-js/stdlib/commit/da42829a85a53e5778d5b18121d5e1a693fb4817) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/assign-diagonal` [(#16656)](https://github.com/stdlib-js/stdlib/pull/16656) _(by Yug Bhatia)_
 -   [`c6d6ec7`](https://github.com/stdlib-js/stdlib/commit/c6d6ec7d0b07b172c5c8979ab2afe549c1defce9) - **docs:** update examples [(#16621)](https://github.com/stdlib-js/stdlib/pull/16621) _(by stdlib-bot)_
@@ -646,14 +657,16 @@ A total of 8 issues were closed in this release:
 
 ### Contributors
 
-A total of 19 people contributed to this release. Thank you to the following contributors:
+A total of 23 people contributed to this release. Thank you to the following contributors:
 
+-   Aryan Sachin
 -   Ashutosh Choubey
 -   Athan Reines
 -   Bhargav Dabhade
 -   Geo Daoyu
 -   Guneet Gill
 -   Karan Anand
+-   Kartik
 -   Kaustubh Patange
 -   Loay Ahmed
 -   Matt Van Horn
@@ -662,11 +675,13 @@ A total of 19 people contributed to this release. Thank you to the following con
 -   Partha Das
 -   Philipp Burckhardt
 -   Samarth Kolarkar
+-   Tanu Saini
 -   Uday Kakade
 -   Ujjwal Verma
 -   Yug Bhatia
 -   anee3
 -   navenavelimargam
+-   raus7n
 
 </section>
 
