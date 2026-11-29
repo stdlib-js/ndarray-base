@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-28)
+## Unreleased (2026-11-29)
 
 <section class="features">
 
@@ -245,6 +245,12 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`91d4140`](https://github.com/stdlib-js/stdlib/commit/91d41400d1788ce88066b54dbf3f3f28b91953f4) - **docs:** update examples [(#16970)](https://github.com/stdlib-js/stdlib/pull/16970) _(by stdlib-bot)_
+-   [`8350d2c`](https://github.com/stdlib-js/stdlib/commit/8350d2c677a821a6ddc59613f8cc48f003852f20) - **docs:** improve doctests for ndarray instances in `ndarray/base/from-scalar-like` [(#16960)](https://github.com/stdlib-js/stdlib/pull/16960) _(by Tanu Saini)_
+-   [`0e4e7bd`](https://github.com/stdlib-js/stdlib/commit/0e4e7bd53071a057ecfa46a35ee658e6f9c91414) - **docs:** improve doctests for ndarray instances in `ndarray/base/unary-reduce-strided1d-dispatch-factory` [(#16962)](https://github.com/stdlib-js/stdlib/pull/16962) _(by Tanu Saini)_
+-   [`770946e`](https://github.com/stdlib-js/stdlib/commit/770946ef6d4e54321b1b5fa40b3c253e3949b85c) - **docs:** improve doctests for ndarray instances in `ndarray/base/unary-reduce-strided1d-dispatch` [(#16961)](https://github.com/stdlib-js/stdlib/pull/16961) _(by Tanu Saini)_
+-   [`3a9b137`](https://github.com/stdlib-js/stdlib/commit/3a9b13710e4993d12c6ba586fcfab960d2fdc8df) - **docs:** improve doctests for ndarray instances in `ndarray/base/unary-reduce-strided1d-dispatch-by` [(#16963)](https://github.com/stdlib-js/stdlib/pull/16963) _(by Tanu Saini)_
+-   [`ddd5084`](https://github.com/stdlib-js/stdlib/commit/ddd50846fc15fb45e2023a71d5fc4b0c40df9d60) - **docs:** improve doctests for ndarray instances in `ndarray/base/unary-reduce-strided1d-dispatch-by-factory` [(#16964)](https://github.com/stdlib-js/stdlib/pull/16964) _(by Tanu Saini)_
 -   [`3ecdfe3`](https://github.com/stdlib-js/stdlib/commit/3ecdfe39090275f99e4c4f66b3867cb104065312) - **docs:** update examples [(#16916)](https://github.com/stdlib-js/stdlib/pull/16916) _(by stdlib-bot)_
 -   [`f8092f9`](https://github.com/stdlib-js/stdlib/commit/f8092f9549829fc21dc67604e36448e581b95643) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/atleast1d` [(#16908)](https://github.com/stdlib-js/stdlib/pull/16908) _(by Aryan Sachin, Athan Reines)_
 -   [`78e0d9b`](https://github.com/stdlib-js/stdlib/commit/78e0d9bb304030d2ef3c4437b42b859b1372a233) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/atleast2d` [(#16909)](https://github.com/stdlib-js/stdlib/pull/16909) _(by Aryan Sachin, Athan Reines)_
