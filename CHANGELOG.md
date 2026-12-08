@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-29)
+## Unreleased (2026-12-08)
 
 <section class="features">
 
@@ -245,6 +245,8 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`506212f`](https://github.com/stdlib-js/stdlib/commit/506212f87f084bc2f135e2a68dbb73ed522b2ba4) - **docs:** update examples [(#17064)](https://github.com/stdlib-js/stdlib/pull/17064) _(by stdlib-bot)_
+-   [`e4ac014`](https://github.com/stdlib-js/stdlib/commit/e4ac014044261f1693dc5e68aecb9eb7a2c22834) - **docs:** improve doctests for ndarray instances in `ndarray/base/copy` [(#17043)](https://github.com/stdlib-js/stdlib/pull/17043) _(by UJJWAL RAJ)_
 -   [`91d4140`](https://github.com/stdlib-js/stdlib/commit/91d41400d1788ce88066b54dbf3f3f28b91953f4) - **docs:** update examples [(#16970)](https://github.com/stdlib-js/stdlib/pull/16970) _(by stdlib-bot)_
 -   [`8350d2c`](https://github.com/stdlib-js/stdlib/commit/8350d2c677a821a6ddc59613f8cc48f003852f20) - **docs:** improve doctests for ndarray instances in `ndarray/base/from-scalar-like` [(#16960)](https://github.com/stdlib-js/stdlib/pull/16960) _(by Tanu Saini)_
 -   [`0e4e7bd`](https://github.com/stdlib-js/stdlib/commit/0e4e7bd53071a057ecfa46a35ee658e6f9c91414) - **docs:** improve doctests for ndarray instances in `ndarray/base/unary-reduce-strided1d-dispatch-factory` [(#16962)](https://github.com/stdlib-js/stdlib/pull/16962) _(by Tanu Saini)_
@@ -663,7 +665,7 @@ A total of 10 issues were closed in this release:
 
 ### Contributors
 
-A total of 23 people contributed to this release. Thank you to the following contributors:
+A total of 24 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan Sachin
 -   Ashutosh Choubey
@@ -682,6 +684,7 @@ A total of 23 people contributed to this release. Thank you to the following con
 -   Philipp Burckhardt
 -   Samarth Kolarkar
 -   Tanu Saini
+-   UJJWAL RAJ
 -   Uday Kakade
 -   Ujjwal Verma
 -   Yug Bhatia
