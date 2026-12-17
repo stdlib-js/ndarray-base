@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-08)
+## Unreleased (2026-12-17)
 
 <section class="features">
 
@@ -245,6 +245,11 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`317887f`](https://github.com/stdlib-js/stdlib/commit/317887f38846bde68a050bfe3d803e56c3a631d3) - **docs:** update examples [(#17592)](https://github.com/stdlib-js/stdlib/pull/17592) _(by stdlib-bot)_
+-   [`c99ad12`](https://github.com/stdlib-js/stdlib/commit/c99ad12610ea4ba9bee3227fd27ae736a43fa9b9) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/assign-scalar` [(#17536)](https://github.com/stdlib-js/stdlib/pull/17536) _(by Philipp Burckhardt)_
+-   [`8d635a6`](https://github.com/stdlib-js/stdlib/commit/8d635a6925cddcfcba3f4142d29b0ce8b70d63ca) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/any-by` [(#17535)](https://github.com/stdlib-js/stdlib/pull/17535) _(by Philipp Burckhardt)_
+-   [`81d1714`](https://github.com/stdlib-js/stdlib/commit/81d1714c12b92530e74846de77593325ca2d11a9) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/any` [(#17301)](https://github.com/stdlib-js/stdlib/pull/17301) _(by Philipp Burckhardt)_
+-   [`aa0b7f5`](https://github.com/stdlib-js/stdlib/commit/aa0b7f5b374662fabca9f5a4819907b0008563cf) - **docs:** add missing comments [(#17251)](https://github.com/stdlib-js/stdlib/pull/17251) _(by Philipp Burckhardt)_
 -   [`506212f`](https://github.com/stdlib-js/stdlib/commit/506212f87f084bc2f135e2a68dbb73ed522b2ba4) - **docs:** update examples [(#17064)](https://github.com/stdlib-js/stdlib/pull/17064) _(by stdlib-bot)_
 -   [`e4ac014`](https://github.com/stdlib-js/stdlib/commit/e4ac014044261f1693dc5e68aecb9eb7a2c22834) - **docs:** improve doctests for ndarray instances in `ndarray/base/copy` [(#17043)](https://github.com/stdlib-js/stdlib/pull/17043) _(by UJJWAL RAJ)_
 -   [`91d4140`](https://github.com/stdlib-js/stdlib/commit/91d41400d1788ce88066b54dbf3f3f28b91953f4) - **docs:** update examples [(#16970)](https://github.com/stdlib-js/stdlib/pull/16970) _(by stdlib-bot)_
