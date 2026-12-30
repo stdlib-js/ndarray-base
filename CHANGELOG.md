@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-23)
+## Unreleased (2026-12-30)
 
 <section class="features">
 
@@ -248,6 +248,15 @@ A total of 13 issues were closed in this release:
 
 <details>
 
+-   [`81df16a`](https://github.com/stdlib-js/stdlib/commit/81df16aa6450beacbe9f8aac9ac0d088201fb661) - **docs:** update examples [(#18044)](https://github.com/stdlib-js/stdlib/pull/18044) _(by stdlib-bot)_
+-   [`cf0d24d`](https://github.com/stdlib-js/stdlib/commit/cf0d24d9243616fc7d12a5b32e0c4fe409a4d319) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/nullary` [(#17912)](https://github.com/stdlib-js/stdlib/pull/17912) _(by Philipp Burckhardt)_
+-   [`5e8c677`](https://github.com/stdlib-js/stdlib/commit/5e8c6778f659cb172189a36042eec6c10a9f2fcc) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/ndarraylike2scalar` [(#17846)](https://github.com/stdlib-js/stdlib/pull/17846) _(by Philipp Burckhardt)_
+-   [`ef36535`](https://github.com/stdlib-js/stdlib/commit/ef365358ceddccc4b1b050a1d6627903a1ea1a56) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/includes` [(#17845)](https://github.com/stdlib-js/stdlib/pull/17845) _(by Philipp Burckhardt)_
+-   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
+-   [`4742917`](https://github.com/stdlib-js/stdlib/commit/4742917194a45bdba1e3fc7b1887f10bae1b9539) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/find` [(#17803)](https://github.com/stdlib-js/stdlib/pull/17803) _(by Philipp Burckhardt)_
+-   [`912cd92`](https://github.com/stdlib-js/stdlib/commit/912cd92b9cceb663b294f3536af3c55c9d84eb84) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/slice-assign` [(#17927)](https://github.com/stdlib-js/stdlib/pull/17927) _(by Philipp Burckhardt)_
+-   [`807ba56`](https://github.com/stdlib-js/stdlib/commit/807ba568df198a77fd9f6315f6e2963708f7c707) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/some` [(#17926)](https://github.com/stdlib-js/stdlib/pull/17926) _(by Philipp Burckhardt)_
+-   [`99bc6bd`](https://github.com/stdlib-js/stdlib/commit/99bc6bd767f1846de3bca0d5d8577bed6d38a044) - **docs:** fix comment typo [(#17982)](https://github.com/stdlib-js/stdlib/pull/17982) _(by Philipp Burckhardt)_
 -   [`2daa3dc`](https://github.com/stdlib-js/stdlib/commit/2daa3dccba55475247d358490ee5f629b93a501b) - **docs:** update example [(#17833)](https://github.com/stdlib-js/stdlib/pull/17833) _(by stdlib-bot)_
 -   [`5ad57b1`](https://github.com/stdlib-js/stdlib/commit/5ad57b15dd6dc00f5f06fad027a928e50959605f) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/fill-by` [(#17802)](https://github.com/stdlib-js/stdlib/pull/17802) _(by Philipp Burckhardt)_
 -   [`25ed583`](https://github.com/stdlib-js/stdlib/commit/25ed58354501fd6167b0ff425a200a20a0a09b48) - **docs:** improve doctests for ndarray instances in `ndarray/base/unary-strided1d-dispatch-factory` [(#17782)](https://github.com/stdlib-js/stdlib/pull/17782) _(by Junaid Momin)_
@@ -688,8 +697,9 @@ A total of 13 issues were closed in this release:
 
 ### Contributors
 
-A total of 26 people contributed to this release. Thank you to the following contributors:
+A total of 27 people contributed to this release. Thank you to the following contributors:
 
+-   Abhay Siri A M
 -   Aryan Sachin
 -   Ashutosh Choubey
 -   Athan Reines
