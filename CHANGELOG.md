@@ -4,12 +4,16 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-30)
+## Unreleased (2026-12-31)
 
 <section class="features">
 
 ### Features
 
+-   [`9acc079`](https://github.com/stdlib-js/stdlib/commit/9acc07999ecc626e7139cd064b92c4f126349d63) - add float16 dtype support to `ndarray/base/broadcast-scalar` [(#15335)](https://github.com/stdlib-js/stdlib/pull/15335)
+-   [`115c788`](https://github.com/stdlib-js/stdlib/commit/115c788f83944eaeb0485f73f16113fcb31b4496) - add float16 dtype support to `ndarray/base/data-buffer` [(#15336)](https://github.com/stdlib-js/stdlib/pull/15336)
+-   [`8213776`](https://github.com/stdlib-js/stdlib/commit/82137761bb1b5eaa4b099f717685fc0234574fe7) - add float16 dtype support to `ndarray/base/ctor` [(#15356)](https://github.com/stdlib-js/stdlib/pull/15356)
+-   [`24f9458`](https://github.com/stdlib-js/stdlib/commit/24f945878e0069f0ebdec7d2fbb89eab074bf06c) - add `float16` dtype support [(#18049)](https://github.com/stdlib-js/stdlib/pull/18049)
 -   [`5ac82c2`](https://github.com/stdlib-js/stdlib/commit/5ac82c211f327c00e3872364bdb1dcad1d64f387) - update `ndarray/base` TypeScript declarations [(#16481)](https://github.com/stdlib-js/stdlib/pull/16481)
 -   [`5178645`](https://github.com/stdlib-js/stdlib/commit/51786453bb62ce9732ee935cd5a9e9b16c267415) - add `ndarraylikes2objects` to namespace
 -   [`b2c3ac9`](https://github.com/stdlib-js/stdlib/commit/b2c3ac9152d0ba245aa07a9655c942ea3f1883ab) - add `ndarray/base/ndarraylikes2objects`
@@ -248,6 +252,13 @@ A total of 13 issues were closed in this release:
 
 <details>
 
+-   [`943c6d3`](https://github.com/stdlib-js/stdlib/commit/943c6d3b40a0ad9b52dd282a59b695612f24e26f) - **docs:** update examples [(#18095)](https://github.com/stdlib-js/stdlib/pull/18095) _(by stdlib-bot)_
+-   [`f5e434b`](https://github.com/stdlib-js/stdlib/commit/f5e434be37f905d8ec5867626e4525c1185e580d) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/nullary-strided1d-dispatch-factory` [(#17944)](https://github.com/stdlib-js/stdlib/pull/17944) _(by Philipp Burckhardt)_
+-   [`ba05bcb`](https://github.com/stdlib-js/stdlib/commit/ba05bcbf6e6541618f7369cdba3ce3006cefe60d) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/nullary-strided1d-dispatch` [(#17913)](https://github.com/stdlib-js/stdlib/pull/17913) _(by Philipp Burckhardt)_
+-   [`9acc079`](https://github.com/stdlib-js/stdlib/commit/9acc07999ecc626e7139cd064b92c4f126349d63) - **feat:** add float16 dtype support to `ndarray/base/broadcast-scalar` [(#15335)](https://github.com/stdlib-js/stdlib/pull/15335) _(by Samarth Kolarkar)_
+-   [`115c788`](https://github.com/stdlib-js/stdlib/commit/115c788f83944eaeb0485f73f16113fcb31b4496) - **feat:** add float16 dtype support to `ndarray/base/data-buffer` [(#15336)](https://github.com/stdlib-js/stdlib/pull/15336) _(by Samarth Kolarkar)_
+-   [`8213776`](https://github.com/stdlib-js/stdlib/commit/82137761bb1b5eaa4b099f717685fc0234574fe7) - **feat:** add float16 dtype support to `ndarray/base/ctor` [(#15356)](https://github.com/stdlib-js/stdlib/pull/15356) _(by Divyanshu, Athan Reines)_
+-   [`24f9458`](https://github.com/stdlib-js/stdlib/commit/24f945878e0069f0ebdec7d2fbb89eab074bf06c) - **feat:** add `float16` dtype support [(#18049)](https://github.com/stdlib-js/stdlib/pull/18049) _(by harshitazzz)_
 -   [`81df16a`](https://github.com/stdlib-js/stdlib/commit/81df16aa6450beacbe9f8aac9ac0d088201fb661) - **docs:** update examples [(#18044)](https://github.com/stdlib-js/stdlib/pull/18044) _(by stdlib-bot)_
 -   [`cf0d24d`](https://github.com/stdlib-js/stdlib/commit/cf0d24d9243616fc7d12a5b32e0c4fe409a4d319) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/nullary` [(#17912)](https://github.com/stdlib-js/stdlib/pull/17912) _(by Philipp Burckhardt)_
 -   [`5e8c677`](https://github.com/stdlib-js/stdlib/commit/5e8c6778f659cb172189a36042eec6c10a9f2fcc) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/ndarraylike2scalar` [(#17846)](https://github.com/stdlib-js/stdlib/pull/17846) _(by Philipp Burckhardt)_
@@ -697,13 +708,14 @@ A total of 13 issues were closed in this release:
 
 ### Contributors
 
-A total of 27 people contributed to this release. Thank you to the following contributors:
+A total of 29 people contributed to this release. Thank you to the following contributors:
 
 -   Abhay Siri A M
 -   Aryan Sachin
 -   Ashutosh Choubey
 -   Athan Reines
 -   Bhargav Dabhade
+-   Divyanshu
 -   Geo Daoyu
 -   Guneet Gill
 -   Junaid Momin
@@ -724,6 +736,7 @@ A total of 27 people contributed to this release. Thank you to the following con
 -   Ujjwal Verma
 -   Yug Bhatia
 -   anee3
+-   harshitazzz
 -   navenavelimargam
 -   raus7n
 
